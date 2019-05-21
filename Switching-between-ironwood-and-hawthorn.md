@@ -1,8 +1,10 @@
 If you already have been working on a release of the devstack and you wish to switch between ironwood and hawthorn branch then run the following commands in the devstack directory.
 
 ```
+make stop
 cd ../ && find . | grep -E \"(__pycache__|\.pyc|\.pyo$)\" | sudo xargs rm -rf && cd devstack
 make dev.checkout
+make dev.up
 make lms-shell
 paver update_db
 ```
