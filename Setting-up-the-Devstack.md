@@ -12,10 +12,16 @@ This is a custom fork of Open edX's docker based development environment, frankl
 
 ## Environment configuration
 
-The `OPENEDX_RELEASE` variable should be set in your \*nix environment. Use the following command to set it.
+The `OPENEDX_RELEASE` variable should be set in your \*nix environment. Use the following command to set it. Currently the devstack supports `ironwood` and `hawthorn` releases of Open edX.
 
 ```
-$ export OPENEDX_RELEASE=ironwood.master
+export OPENEDX_RELEASE=ironwood.master
+```
+
+OR
+
+```
+export OPENEDX_RELEASE=hawthorn.master
 ```
 
 To avoid doing this everytime, add the above line to your bash or zsh profile.
