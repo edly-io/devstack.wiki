@@ -44,6 +44,7 @@ cd devstack
 git checkout open-release/ironwood.master # OR open-release/hawthorn.master
 make requirements
 make dev.clone
+make dev.checkout
 make pull
 make dev.provision
 ```
